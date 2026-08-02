@@ -1,0 +1,10 @@
+{
+  "id": "myqee-homepage",
+  "name": "Myqee Research Homepage",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "A daily research dashboard with todo management, Pomodoro timer, time tracking, and quick capture — fully integrated with your daily notes.",
+  "author": "Myqee",
+  "authorUrl": "https://github.com/myqee32-commits",
+  "isDesktopOnly": false
+}
